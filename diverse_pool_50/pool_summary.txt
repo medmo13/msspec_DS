@@ -1,0 +1,11 @@
+FULL POOL: n=151
+  rho  min 0.099  median 1.473  max 8.028  convergent(<1) 50  divergent(>=1) 101
+  natoms min 10  median 95  max 298
+  ke_eV  min 5.0  median 33.0  max 835.8
+  sources {'BO': 119, 'prod3000': 32}
+
+PICKED 50: n=50
+  rho  min 0.099  median 1.502  max 8.028  convergent(<1) 17  divergent(>=1) 33
+  natoms min 10  median 95  max 298
+  ke_eV  min 5.0  median 33.5  max 835.8
+  sources {'BO': 35, 'prod3000': 15}

@@ -1,0 +1,9 @@
+id,rc,fortran_domains,python_domains,atoms_placed_differently
+r_2181_s_0611_ke_36.85_LaAlO3_perovskite_o_00m1_phi_96.5,0,3,3,0
+SrTiO3_E5.0_p6,0,7,7,182
+MgO_E5.0_p6,0,10,10,0
+Al_E9.0_p6,0,6,6,0
+Ni_E5.0_p6,0,6,6,0
+TiO2-rutile_E5.0_p6,0,4,4,0
+W_E6.0_p5,0,3,3,0
+GaAs_E5.0_p6,0,3,3,0

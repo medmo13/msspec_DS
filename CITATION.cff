@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "msspec_DS: domain sweep for photoelectron diffraction in MsSpec"
+version: "1.0.0"
+type: software
+authors:
+  - family-names: Benaissa
+    given-names: Mohammed
+    affiliation: "Institut de Physique de Rennes (IPR), UMR 6251, Université de Rennes, CNRS, Rennes, France"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/medmo13/msspec_DS"
+abstract: "A copy of the MsSpec multiple-scattering package with a domain-sweep solver (relaxed block Gauss-Seidel over outward-ordered domains) for photoelectron diffraction, with CPU and GPU back ends."
+keywords:
+  - photoelectron diffraction
+  - multiple scattering
+  - block Gauss-Seidel
+  - GPU
+references:
+  - type: software
+    title: "MsSpec"
+    url: "https://msspec.cnrs.fr"
+    authors:
+      - name: "The MsSpec developers"

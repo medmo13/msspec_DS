@@ -1,0 +1,15 @@
+{
+  "title": "msspec_DS: domain sweep for photoelectron diffraction in MsSpec",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {"name": "Benaissa, Mohammed",
+     "affiliation": "Institut de Physique de Rennes (IPR), UMR 6251, Université de Rennes, CNRS, Rennes, France"}
+  ],
+  "description": "A copy of the MsSpec multiple-scattering package with a domain-sweep solver (relaxed block Gauss-Seidel over outward-ordered domains) for photoelectron diffraction, with CPU and GPU back ends, and the study scripts and result tables. MsSpec is developed at the Institut de Physique de Rennes; upstream: https://msspec.cnrs.fr",
+  "license": "gpl-3.0-or-later",
+  "keywords": ["photoelectron diffraction", "multiple scattering", "block Gauss-Seidel", "GPU"],
+  "related_identifiers": [
+    {"identifier": "https://msspec.cnrs.fr", "relation": "isDerivedFrom", "resource_type": "software"}
+  ]
+}

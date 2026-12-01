@@ -1,0 +1,10 @@
+id,method,status,wall_s,peak_rss_mib
+r_0293_s_0085_ke_806.27_Si_diamond_o_10m2_phi_176.3,LU,ok,2.56,833.9
+r_0293_s_0085_ke_806.27_Si_diamond_o_10m2_phi_176.3,exp3,ok,2.35,826.5
+r_0293_s_0085_ke_806.27_Si_diamond_o_10m2_phi_176.3,sweep3,ok,2.46,833.2
+r_2181_s_0611_ke_36.85_LaAlO3_perovskite_o_00m1_phi_96.5,LU,ok,7.58,858.3
+r_2181_s_0611_ke_36.85_LaAlO3_perovskite_o_00m1_phi_96.5,exp3,ok,8.78,880.0
+r_2181_s_0611_ke_36.85_LaAlO3_perovskite_o_00m1_phi_96.5,sweep3,ok,4.44,848.6
+SiC_E21.7_p5,LU,ok,2.68,841.5
+SiC_E21.7_p5,exp3,ok,3.48,840.2
+SiC_E21.7_p5,sweep3,ok,2.61,839.2
