@@ -4,6 +4,7 @@
 
 <p align="center">
 [![Documentation](https://img.shields.io/badge/Docs-MkDocs_Material-indigo?logo=materialformkdocs)](https://medmo13.github.io/msspec_DS/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308795.svg)](https://doi.org/10.5281/zenodo.25308795)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](license.txt)
 [![CUDA + CPU](https://img.shields.io/badge/Backends-CPU%20%7C%20CPU__Stored%20%7C%20GPU-76B900?logo=nvidia)](docs/usage.md)
 [![Precision](https://img.shields.io/badge/Precision-FP64%20%7C%20FP32%20%7C%20TF32%20%7C%20FP16%20%7C%20BF16-teal)](docs/methods.md)
@@ -70,6 +71,7 @@ Study tables and scripts reside in `diverse_pool_50/`, `article/study/` (60-case
   author  = {Benaissa, Mohammed},
   title   = {{msspec\_DS}: domain sweep for photoelectron diffraction in MsSpec},
   version = {1.0.0},
+  doi     = {10.5281/zenodo.25308795},
   url     = {https://github.com/medmo13/msspec_DS},
   license = {GPL-3.0-or-later}
 }
