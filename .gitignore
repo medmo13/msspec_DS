@@ -5,3 +5,7 @@ __pycache__/
 *.o
 *.mod
 build/
+
+# Documentation build and manuscript drafts
+site/
+paper/
